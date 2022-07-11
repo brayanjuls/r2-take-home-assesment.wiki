@@ -7,7 +7,7 @@ This project aims to generate ingestions and transformations data pipeline to pr
 * [Challenge](https://docs.google.com/document/d/17qc8rup7swlvHebhlcomTRk7DLxki9b4R6knmmg8Wl8/edit)
 
 ### Assumptions
-* Each marketplace store their transaction in the same bucket but different folders.
+* Each marketplace stores their transactions in the same bucket but different folders.
 * Each marketplace will have one instance of the ingestion and transformation pipelines.
 * Each marketplace will store about 180 MB on sales transaction files and 70 MB on store data files. 
 
@@ -26,9 +26,9 @@ Class Diagram
 This data model has three parts:
  * raw: the first one is the raw tables which represents the data exactly as it is in the source, the idea of keeping them it is raw format is to make the extractor dump and easy to configure, additionally we transfer all the business logic to another component(sql) meaning that if we ever want to apply a change in the entire dataset we don't have to re-ingest all the data. 
 
-* star schema: the second one is a small set of fact and dimension tables, the idea here is to organize the data in a standard way that can be easily used to apply analytics and generate report. The store dimension has two additional columns start_date and end_date which will be used to identify changes in the store name or store group. 
+* star schema: the second one is a small set of fact and dimension tables, the idea here is to organize the data in a standard way that can be easily used to apply analytics and generate reports. The store dimension has two additional columns start_date and end_date which will be used to identify changes in the store name or store group. 
 
-* reports: the final tables are a set of independent report that will serve user's dashboard. Here indexes will be applied to date columns. 
+* reports: the final tables are a set of independent reports that will serve the user's dashboard. Here indexes will be applied to date columns. 
 
 Diagram
 
