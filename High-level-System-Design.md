@@ -35,4 +35,8 @@ Diagram
 ![Data Modeling](https://drive.google.com/uc?export=view&id=1oEDRnsjBnK2CuHzjEC_YsKPA4vVJC8tS)
 
 ### Data Quality and Transformation
-TBD
+*TBD*
+
+Diagram
+
+![Data Transformation](https://drive.google.com/uc?export=view&id=1VU0cKS2j6FoD0tCbg4MD3GNRV_v-AHhG)
